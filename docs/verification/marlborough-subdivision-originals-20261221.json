@@ -1,0 +1,17 @@
+{
+  "results": [
+    {
+      "title": "Marlborough Variation 38 section 32 report",
+      "status": "unavailable",
+      "source": "https://www.marlborough.govt.nz/repository/libraries/id:2ifzri1o01cxbymxkvwz/hierarchy/documents/your-council/environmental-policy-and-plans/warmp-variation-38-list/B%20Section_32_Report.pdf",
+      "error": "Error: Unable to retrieve original: curl: (22) The requested URL returned error: 405\n"
+    },
+    {
+      "title": "Marlborough State of the Environment 2008 Land section",
+      "status": "unavailable",
+      "source": "https://www.marlborough.govt.nz/repository/libraries/id:2ifzri1o01cxbymxkvwz/hierarchy/documents/environment/state-of-the-environment-reporting-2008-section-3-list/SOE_2008_Sec3_Land.pdf",
+      "error": "Error: Unable to retrieve original: curl: (22) The requested URL returned error: 405\n"
+    }
+  ],
+  "contributedImage": "/assets/historical/documents/marlborough-subdivision-trends-mdc-excerpt-2008.jpg"
+}
