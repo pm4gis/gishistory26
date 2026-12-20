@@ -16,11 +16,12 @@ for(const f of files){
  try {
   let bytes;
   try {
-    const response=await fetch(f.from,{headers:{'User-Agent':'Mozilla/5.0','Accept':'application/pdf,*/*'},signal:AbortSignal.timeout(25000)});
+    const sourceUrl=f.from.replace('/id:','/id%3A');
+    const response=await fetch(sourceUrl,{headers:{'User-Agent':'Mozilla/5.0','Referer':'https://www.marlborough.govt.nz/','Accept':'application/pdf,*/*'},signal:AbortSignal.timeout(25000)});
     if(!response.ok)throw Error('HTTP '+response.status);
     bytes=Buffer.from(await response.arrayBuffer());
   }catch(error){
-    const transfer=spawnSync('curl',['--fail','--location','--retry','2','--retry-delay','2','--max-time','45','--silent','--show-error','-A','Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36',f.from],{timeout:70000,maxBuffer:25*1024*1024});
+    const transfer=spawnSync('curl',['--fail','--location','--retry','2','--retry-delay','2','--max-time','45','--silent','--show-error','-A','Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36','-e','https://www.marlborough.govt.nz/',f.from.replace('/id:','/id%3A')],{timeout:70000,maxBuffer:25*1024*1024});
     if(transfer.status!==0)throw Error('Unable to retrieve original: '+transfer.stderr.toString().slice(0,220));
     bytes=transfer.stdout;
   }
