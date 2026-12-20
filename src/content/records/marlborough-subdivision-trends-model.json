@@ -64,5 +64,19 @@
   "status": "Documented council GIS system; technical implementation details attributed to project lead",
   "recollections": [
     "Marc Galle, the project lead, reports that the original Avenue/ArcView model was later ported to Visual Basic for ArcGIS Desktop and used Monte Carlo selection, weighting tables, an explicit mathematical formula and calibration against five years of historical subdivision data."
-  ]
+  ],
+  "photoGallery": {
+    "title": "Original source excerpt and archived documents",
+    "intro": "The original excerpt supplied by Marc Galle, reproduced from Marlborough District Council's 2008 State of the Environment report. The source reports are retained alongside this entry where downloadable originals are available.",
+    "credit": "Source: Marlborough District Council, State of the Environment Marlborough (2008), Land section; image supplied by project lead Marc Galle.",
+    "items": [
+      {
+        "assetPath": "/assets/historical/documents/marlborough-subdivision-trends-mdc-excerpt-2008.jpg",
+        "alt": "Original Marlborough District Council passage headed Subdivision trend analysis to show cumulative effects of allowing subdivision",
+        "caption": "Council report excerpt describing a subdivision-trends study and software developed to model cumulative effects of subdivision decisions over 10 or 50 years.",
+        "width": 397,
+        "height": 420
+      }
+    ]
+  }
 }
