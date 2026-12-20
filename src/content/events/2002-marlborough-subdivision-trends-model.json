@@ -1,0 +1,34 @@
+{
+  "id": "2002-marlborough-subdivision-trends-model",
+  "dateDisplay": "2002",
+  "startDate": "2002",
+  "datePrecision": "year",
+  "year": 2002,
+  "label": "Marlborough District Council develops subdivision trends GIS model",
+  "summary": "Marc Galle reports leading a GIS simulation of cumulative Wairau Plain subdivisions, developed with Andre Post and Harley Prowse. The model was initially written in Avenue for ArcView and later ported to Visual Basic for ArcGIS Desktop; the council's 2008 report independently documents the subdivision-trends modelling software.",
+  "url": "/systems/marlborough-subdivision-trends-model/",
+  "passageIds": [],
+  "recordIds": [
+    "system:marlborough-subdivision-trends-model"
+  ],
+  "categories": [
+    "GIS",
+    "local government",
+    "subdivision",
+    "simulation",
+    "Wairau Plain"
+  ],
+  "sources": [
+    {
+      "label": "Marc Galle, project lead, contribution received 21 December 2026",
+      "url": ""
+    },
+    {
+      "label": "Marlborough District Council (2008), State of the Environment, printed p. 305",
+      "url": "https://www.marlborough.govt.nz/repository/libraries/id:2ifzri1o01cxbymxkvwz/hierarchy/documents/environment/state-of-the-environment-reporting-2008-section-3-list/SOE_2008_Sec3_Land.pdf#page=40"
+    }
+  ],
+  "themeIds": [
+    "profession"
+  ]
+}
