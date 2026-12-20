@@ -1,0 +1,68 @@
+{
+  "id": "system:marlborough-subdivision-trends-model",
+  "slug": "marlborough-subdivision-trends-model",
+  "name": "Marlborough subdivision trends GIS model",
+  "kind": "Technology",
+  "category": "Local government GIS",
+  "url": "/systems/marlborough-subdivision-trends-model/",
+  "description": "A GIS-based simulation developed by Marlborough District Council in 2002 to examine the cumulative effects of rural subdivision on the Wairau Plain.",
+  "story": [
+    "In 2002 Marlborough District Council developed a spatial model to examine how successive subdivision decisions could change land-use patterns on the Wairau Plain. The council's 2008 State of the Environment report describes a subdivision trends study, including software developed by the council to project the cumulative consequences of continued decision-making over periods such as 10 or 50 years. The study is also identified in the council's section 32 report as its 2003 Subdivision Trends Analysis.",
+    "In a first-hand contribution received in December 2026, project lead Marc Galle identifies the development team as Marc Galle, Andre Post and Harley Prowse. He recalls that the original model was implemented using Avenue in Esri ArcView and was later ported to Visual Basic for ArcGIS Desktop. He describes Monte Carlo selection, weighting tables, an explicitly defined mathematical formula and calibration against five years of historical data. These technical and personal details are attributed to the contributor; the two council reports independently support the existence and planning purpose of the subdivision-trends software but do not establish all its implementation details.",
+    "The model is an example of GIS used for scenario-based planning by a New Zealand territorial authority in the early 2000s. It sought to help planners assess the cumulative effects of subdivision approvals rather than considering individual applications in isolation."
+  ],
+  "paragraphSources": [
+    [
+      {
+        "label": "Marlborough District Council, State of the Environment Marlborough 2008, chapter 11: Land, printed p. 305 (PDF p. 40)",
+        "url": "https://www.marlborough.govt.nz/repository/libraries/id:2ifzri1o01cxbymxkvwz/hierarchy/documents/environment/state-of-the-environment-reporting-2008-section-3-list/SOE_2008_Sec3_Land.pdf#page=40"
+      },
+      {
+        "label": "Marlborough District Council, Variation 38 section 32 report, references on printed p. 43 (PDF p. 43)",
+        "url": "https://www.marlborough.govt.nz/repository/libraries/id:2ifzri1o01cxbymxkvwz/hierarchy/documents/your-council/environmental-policy-and-plans/warmp-variation-38-list/B%20Section_32_Report.pdf#page=43"
+      }
+    ],
+    [
+      {
+        "label": "Marc Galle, first-hand historical contribution to NZ GIS History, received 21 December 2026 (project lead)",
+        "url": ""
+      },
+      {
+        "label": "Marlborough District Council, 2008 State of the Environment report, printed p. 305, independent support for subdivision-trends software",
+        "url": "https://www.marlborough.govt.nz/repository/libraries/id:2ifzri1o01cxbymxkvwz/hierarchy/documents/environment/state-of-the-environment-reporting-2008-section-3-list/SOE_2008_Sec3_Land.pdf#page=40"
+      }
+    ],
+    [
+      {
+        "label": "Marlborough District Council, State of the Environment Marlborough 2008, printed p. 305",
+        "url": "https://www.marlborough.govt.nz/repository/libraries/id:2ifzri1o01cxbymxkvwz/hierarchy/documents/environment/state-of-the-environment-reporting-2008-section-3-list/SOE_2008_Sec3_Land.pdf#page=40"
+      }
+    ]
+  ],
+  "sources": [
+    {
+      "label": "Marlborough District Council (2008), State of the Environment Marlborough, chapter 11: Land, printed p. 305",
+      "url": "https://www.marlborough.govt.nz/repository/libraries/id:2ifzri1o01cxbymxkvwz/hierarchy/documents/environment/state-of-the-environment-reporting-2008-section-3-list/SOE_2008_Sec3_Land.pdf#page=40"
+    },
+    {
+      "label": "Marlborough District Council, Variation 38, section 32 report, appendix 1, printed p. 43: cites Subdivision Trends Analysis (2003)",
+      "url": "https://www.marlborough.govt.nz/repository/libraries/id:2ifzri1o01cxbymxkvwz/hierarchy/documents/your-council/environmental-policy-and-plans/warmp-variation-38-list/B%20Section_32_Report.pdf#page=43"
+    },
+    {
+      "label": "Marc Galle, project lead, first-hand contribution received 21 December 2026",
+      "url": ""
+    }
+  ],
+  "aliases": [
+    "Subdivision Trends Analysis",
+    "Wairau Plain subdivision trend model",
+    "Marlborough GIS subdivision simulation"
+  ],
+  "themeIds": [
+    "profession"
+  ],
+  "status": "Documented council GIS system; technical implementation details attributed to project lead",
+  "recollections": [
+    "Marc Galle, the project lead, reports that the original Avenue/ArcView model was later ported to Visual Basic for ArcGIS Desktop and used Monte Carlo selection, weighting tables, an explicit mathematical formula and calibration against five years of historical subdivision data."
+  ]
+}
