@@ -14,18 +14,18 @@
     "preview": "astro preview --host 0.0.0.0"
   },
   "dependencies": {
-    "@astrojs/svelte": "9.0.1",
+    "@astrojs/svelte": "9.1.7",
     "@fontsource-variable/dm-sans": "5.2.8",
-    "astro": "7.3.8",
-    "d3-scale": "4.0.2",
+    "astro": "7.5.4",
+    "d3-scale": "4.0.3",
     "graphology": "0.26.0",
-    "pagefind": "1.4.0",
-    "sigma": "4.0.0",
-    "svelte": "5.57.2",
-    "sharp": "0.35.5"
+    "pagefind": "1.6.0",
+    "sigma": "4.1.4",
+    "svelte": "5.63.0",
+    "sharp": "0.35.6"
   },
   "devDependencies": {
-    "@astrojs/check": "0.9.6",
+    "@astrojs/check": "0.9.12",
     "@types/d3-scale": "4.0.9",
     "@types/node": "22.19.0",
     "typescript": "5.9.3"
